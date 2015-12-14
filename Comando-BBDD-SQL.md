@@ -10,3 +10,5 @@ ALTER TABLE `COCHE` ADD `KILOMETROS` INT( 6 ) NOT NULL ; **//agregar un campo a 
 ALTER TABLE `COCHE` ADD PRIMARY KEY ( `MATRICULA` ) ; **//agregar clave principal a un campo ya creado**
 
 ALTER TABLE `ORDEN_REPARACION` DROP `COD_REPARACION` ; **//borrar campo en una BBDD**
+
+ALTER TABLE `ORDEN_REPARACION` ADD INDEX ( `DNI` ) ; **//asignar un campo index**
