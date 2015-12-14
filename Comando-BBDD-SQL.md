@@ -1,5 +1,10 @@
 # COMANDOS SQL
 
+CREATE DATABASE TALLER2; //crear una base de datos
 
-ALTER TABLE `COCHE` ADD `KILOMETROS` INT( 6 ) NOT NULL ; //agregar un campo a una BBDD
-ALTER TABLE `COCHE` ADD PRIMARY KEY ( `MATRICULA` ) ; //agregar clave principal a un campo
+CREATE TABLE MECANICOS
+(NOMBRE CHAR(25), APELLIDO CHAR(25), DNI CHAR(10), FECHA_NACIMIENTO DATE, TITULACION CHAR(50)); //crear tabla y agregar campos cuando creas una tabla
+
+ALTER TABLE `COCHE` ADD `KILOMETROS` INT( 6 ) NOT NULL ; //agregar un campo a una BBDD ya creada
+
+ALTER TABLE `COCHE` ADD PRIMARY KEY ( `MATRICULA` ) ; //agregar clave principal a un campo ya creado
