@@ -14,6 +14,4 @@ ALTER TABLE `ORDEN_REPARACION` DROP `COD_REPARACION` ; **//borrar campo en una B
 ALTER TABLE `ORDEN_REPARACION` ADD INDEX ( `DNI` ) ; **//asignar un campo index**
 
 INSERT INTO `TALLER`.`MECANICOS` (`DNI` ,`NOMBRE` ,`APELLIDO` ,`TITULACION` ,`FECHA_NACIMIENTO`)
-VALUES ('444444444D', 'Alex', 'Garcia', 'FP superior mecanica', '1965-5-7');
-
-**//insertar registros a una tabla**
+VALUES ('444444444D', 'Alex', 'Garcia', 'FP superior mecanica', '1965-5-7'); **//insertar registros a una tabla**
