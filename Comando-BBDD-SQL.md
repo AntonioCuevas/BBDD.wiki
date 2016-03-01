@@ -31,3 +31,7 @@ LIMIT 0 , 30
 
 
 INSERT INTO jugadores_historico SELECT * FROM Jugador WHERE YEAR(Fecha_alta) < YEAR(current_date()) **//Insertar datos de una tabla a otra**
+
+
+
+SELECT AVG(column_name) FROM table_name **//sacar media**
