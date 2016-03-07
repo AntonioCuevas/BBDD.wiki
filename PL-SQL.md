@@ -1,7 +1,12 @@
 // **set serveroutput on** Sirve para ver lo que hacer por pantalla
-// **declare** sirve para declarar una variable temporal
+
+// **declare** Sirve para declarar una variable temporal
+
 // **:=** para asignar
-// **' '** las comillas simples son para letras y string
+
+// **' '** comillas simples son para letras y string
+
+//**begin** Inicia el programa
 
 
 Asignas un nombre a una variable y después lo imprimes:
