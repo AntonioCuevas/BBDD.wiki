@@ -12,3 +12,7 @@
 Asignas un nombre a una variable y después lo imprimes:
 
 ![](http://i.imgur.com/kXkL4nD.png)
+
+Se crea un while que suma +1 a una variable y la imprime por pantalla
+
+![](http://i.imgur.com/HdDb1O4.png)
