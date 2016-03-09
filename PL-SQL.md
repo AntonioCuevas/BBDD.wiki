@@ -16,3 +16,7 @@ Asignas un nombre a una variable y después lo imprimes:
 Se crea un while que suma +1 a una variable y la imprime por pantalla
 
 ![](http://i.imgur.com/HdDb1O4.png)
+
+Te pide dos datos por pantalla y te imprime la media
+
+![](http://i.imgur.com/LfDOjtb.png)
