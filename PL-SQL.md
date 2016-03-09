@@ -26,3 +26,6 @@ Te pide dos datos por pantalla y te imprime la media
 Se insertan dos numeros por pantalla y te saca el menor
 
 ![](http://i.imgur.com/DcNss5b.png)
+
+Ponemos una cantidad en segundos y lo pasamos a horas
+![](http://i.imgur.com/6XFIEeF.png)
