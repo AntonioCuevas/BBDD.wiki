@@ -2,6 +2,8 @@
 
 // **declare** Sirve para declarar una variable temporal
 
+//**:=$** Te pide el dato para que lo insertes tu por pantalla
+
 // **:=** para asignar
 
 // **' '** comillas simples son para letras y string
