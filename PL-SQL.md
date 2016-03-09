@@ -22,3 +22,7 @@ Se crea un while que suma +1 a una variable y la imprime por pantalla
 Te pide dos datos por pantalla y te imprime la media
 
 ![](http://i.imgur.com/LfDOjtb.png)
+
+Se insertan dos numeros por pantalla y te saca el menor
+
+![](http://i.imgur.com/DcNss5b.png)
