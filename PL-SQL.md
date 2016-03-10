@@ -29,3 +29,6 @@ Se insertan dos numeros por pantalla y te saca el menor
 
 Ponemos una cantidad en segundos y lo pasamos a horas
 ![](http://i.imgur.com/6XFIEeF.png)
+
+Creamos una tabla e insertamos registros
+![](http://i.imgur.com/elfRh2E.png)
