@@ -32,3 +32,6 @@ Ponemos una cantidad en segundos y lo pasamos a horas
 
 Creamos una tabla e insertamos registros
 ![](http://i.imgur.com/elfRh2E.png)
+
+Creamos una variable, después hacemos un SELECT y le asignamos el valor a la variable, despues imprimimos por pantalla el resultado.
+![](http://i.imgur.com/hAri5Ic.png)
