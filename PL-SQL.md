@@ -38,3 +38,6 @@ Creamos una variable, después hacemos un SELECT y le asignamos el valor a la va
 
 Creamos una variable y le asignamos el nombre de todos los que tengan como cp 46022
 ![](http://i.imgur.com/QQ0NhRu.png)
+
+Borramos un registro y despues imprimimos cuantos registros se han borrado
+![](http://i.imgur.com/tjDHi93.png)
