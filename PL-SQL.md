@@ -41,3 +41,6 @@ Creamos una variable y le asignamos el nombre de todos los que tengan como cp 46
 
 Borramos un registro y despues imprimimos cuantos registros se han borrado
 ![](http://i.imgur.com/tjDHi93.png)
+
+Agregamos una columna a la tabla clientes
+![](http://i.imgur.com/Rx5maTE.png)
