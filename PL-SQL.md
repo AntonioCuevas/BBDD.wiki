@@ -35,3 +35,6 @@ Creamos una tabla e insertamos registros
 
 Creamos una variable, después hacemos un SELECT y le asignamos el valor a la variable, despues imprimimos por pantalla el resultado.
 ![](http://i.imgur.com/hAri5Ic.png)
+
+Creamos una variable y le asignamos el nombre de todos los que tengan como cp 46022
+![](http://i.imgur.com/QQ0NhRu.png)
