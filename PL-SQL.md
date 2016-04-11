@@ -47,3 +47,6 @@ Agregamos una columna a la tabla clientes
 
 Se modifica el limite de la columna crédito cuyo código postal sea 46022
 ![](http://i.imgur.com/HjFltrs.png)
+
+Creamos un bucle mediante un while que te da todos los numeros pares asta el 100
+![](http://i.imgur.com/A1LrcE1.png)
