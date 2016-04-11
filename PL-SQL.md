@@ -44,3 +44,6 @@ Borramos un registro y despues imprimimos cuantos registros se han borrado
 
 Agregamos una columna a la tabla clientes
 ![](http://i.imgur.com/Rx5maTE.png)
+
+Se modifica el limite de la columna crédito cuyo código postal sea 46022
+![](http://i.imgur.com/HjFltrs.png)
