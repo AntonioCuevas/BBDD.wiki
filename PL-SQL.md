@@ -50,3 +50,6 @@ Se modifica el limite de la columna crédito cuyo código postal sea 46022
 
 Creamos un bucle mediante un while que te da todos los numeros pares asta el 100
 ![](http://i.imgur.com/fiMWwg2.png)
+
+Suma de todos los numeros pares asta 100
+![](http://i.imgur.com/2LWKniy.png)
