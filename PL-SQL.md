@@ -53,3 +53,6 @@ Creamos un bucle mediante un while que te da todos los numeros pares asta el 100
 
 Suma de todos los numeros pares asta 100
 ![](http://i.imgur.com/2LWKniy.png)
+
+Ciclo repetitivo que calcula el porcentaje de un numero
+![](http://i.imgur.com/BZUfq2X.png)
