@@ -59,3 +59,6 @@ Ciclo repetitivo que calcula el porcentaje de un numero
 
 Case que asigna un texto a un valor random
 ![](http://i.imgur.com/ICjcJW6.png)
+
+Ciclo for que imprime todos los caracteres ASCII del 0 al 128
+![](http://i.imgur.com/Yq9MvMC.png)
