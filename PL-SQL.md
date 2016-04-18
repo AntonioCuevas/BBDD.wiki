@@ -56,3 +56,6 @@ Suma de todos los numeros pares asta 100
 
 Ciclo repetitivo que calcula el porcentaje de un numero
 ![](http://i.imgur.com/BZUfq2X.png)
+
+Case que asigna un texto a un valor random
+![](http://i.imgur.com/ICjcJW6.png)
