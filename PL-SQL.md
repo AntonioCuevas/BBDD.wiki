@@ -62,3 +62,6 @@ Case que asigna un texto a un valor random
 
 Ciclo for que imprime todos los caracteres ASCII del 0 al 128
 ![](http://i.imgur.com/Yq9MvMC.png)
+
+Creamos una tabla(indice, array) y le asignamos del 0 al 10 con un for
+![](http://i.imgur.com/rxKLVpr.png)
