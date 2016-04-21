@@ -65,3 +65,6 @@ Ciclo for que imprime todos los caracteres ASCII del 0 al 128
 
 Creamos una tabla(indice, array) y le asignamos del 0 al 10 con un for
 ![](http://i.imgur.com/rxKLVpr.png)
+
+Consulta SELECT en una tabla llamada clientes
+![](http://i.imgur.com/tv5CNCo.png)
