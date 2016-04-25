@@ -68,3 +68,6 @@ Creamos una tabla(indice, array) y le asignamos del 0 al 10 con un for
 
 Consulta SELECT en una tabla llamada clientes
 ![](http://i.imgur.com/tv5CNCo.png)
+
+Creamos un procedimiento el cual es un loop que cuenta asta el numero que insertas
+![](http://i.imgur.com/Z1CsDBN.png)
