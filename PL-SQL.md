@@ -71,3 +71,6 @@ Consulta SELECT en una tabla llamada clientes
 
 Creamos un procedimiento el cual es un loop que cuenta asta el numero que insertas
 ![](http://i.imgur.com/Z1CsDBN.png)
+
+6.10 ERROR
+![](http://i.imgur.com/iXzHU0D.png)
