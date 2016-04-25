@@ -74,3 +74,6 @@ Creamos un procedimiento el cual es un loop que cuenta asta el numero que insert
 
 6.10 ERROR
 ![](http://i.imgur.com/iXzHU0D.png)
+
+Creamos un procedimiento el cual te devuelve el numero menos de dos insertados
+![+(http://i.imgur.com/uwDAovj.png)
